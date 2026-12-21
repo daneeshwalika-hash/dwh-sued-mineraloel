@@ -27,3 +27,12 @@ Thumbs.db
 # Logdateien und neu erzeugte Daten (scripts/generate_data.py)
 *.log
 data/generated/
+
+# Weitere virtuelle Umgebungen, Datenbank-Dumps, IDE- und Notebook-Dateien
+venv/
+env/
+*.dump
+*.backup
+*.sql.gz
+*.iml
+.ipynb_checkpoints/
