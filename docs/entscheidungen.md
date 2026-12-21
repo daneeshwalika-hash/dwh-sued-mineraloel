@@ -726,8 +726,8 @@ Eine Entscheidung wird nie geändert. Ersetzt eine neue Entscheidung eine alte, 
   beim nächsten Lauf. Kein stilles Ändern eines bestehenden Dokuments.
 - **Folgen:** Der Widerspruch im alten Bild ist hiermit gemeldet; ob es angepasst oder archiviert wird, entscheidet der
   Projektverantwortliche. Leitfrage des Steckbriefs festgelegt vom Projektverantwortlichen am 19.10.2026.
-  **Offen:** Seed und Name des Generator-Skripts der synthetischen Daten stehen in keiner Projektdatei; der Steckbrief
-  nennt sie als Nachtrag.
+  **Erledigt:** Das Generator-Skript der synthetischen Daten liegt als `scripts/generate_data.py` (Seed 42) im Projekt;
+  der Steckbrief nennt beides.
 
 ## E-46 · Löschfristen für Zwischen- und Protokolldaten
 
