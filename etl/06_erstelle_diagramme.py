@@ -31,7 +31,6 @@ Reproduzierbar (Q-05, E-41):
   - Reihenfolge immer per ORDER BY in SQL, nie aus der Datenbank "zufällig".
   - Zahlenformat mit eigener Funktion zahl_de(), NICHT mit locale.setlocale (hängt von Windows ab).
 """
-import csv
 import hashlib
 import importlib
 import sys
